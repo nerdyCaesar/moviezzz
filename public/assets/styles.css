@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f5f8;
+    color: #182235;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 48px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    margin-bottom: 8px;
+}
+
+.panel {
+    margin-top: 28px;
+    padding: 24px;
+    background: white;
+    border: 1px solid #dce2eb;
+    border-radius: 12px;
+}
+
+.success {
+    color: #176438;
+    font-weight: bold;
+}
+
+.error {
+    color: #a12626;
+    font-weight: bold;
+}
