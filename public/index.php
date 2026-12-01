@@ -1,9 +1,6 @@
-<!-- Opens the database connection and checks the four tables and required roles and shows whether the base website is ready or not -->
-
-
 <?php
 
-
+// Opens the database connection and checks the four tables and required roles and shows whether the base website is ready or not
 declare(strict_types=1);
 error_reporting(E_ALL);
 ini_set('display_errors', '1');
