@@ -125,4 +125,43 @@
             showLoader();
         }
     });
+        // Light and dark mode
+    const themeButton = document.getElementById("theme-toggle");
+
+    function updateThemeButton() {
+        const currentTheme =
+            document.documentElement.getAttribute("data-theme");
+
+        if (themeButton) {
+            themeButton.textContent =
+                currentTheme === "dark" ? "Light mode" : "Dark mode";
+
+            themeButton.setAttribute(
+                "aria-pressed",
+                currentTheme === "dark" ? "true" : "false"
+            );
+        }
+    }
+
+    if (themeButton) {
+        updateThemeButton();
+
+        themeButton.addEventListener("click", () => {
+            const currentTheme =
+                document.documentElement.getAttribute("data-theme");
+
+            const newTheme =
+                currentTheme === "dark" ? "light" : "dark";
+
+            document.documentElement.setAttribute("data-theme", newTheme);
+
+            try {
+                localStorage.setItem("moviezzz-theme", newTheme);
+            } catch (error) {
+                // Theme still works for this page if storage is unavailable.
+            }
+
+            updateThemeButton();
+        });
+    }
 })();
