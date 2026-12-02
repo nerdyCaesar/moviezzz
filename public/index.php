@@ -1,4 +1,6 @@
 <?php
+error_reporting(E_ALL);
+iniset('display_errors','1');
 require __DIR__ . '/../app/bootstrap.php';
 $user = current_user();
 $search = input($_GET, 'q');
