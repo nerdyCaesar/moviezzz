@@ -30,7 +30,8 @@ Searchbar with title, genre, duration and rating filters
 
 ## My features - Nich
 - Light/Dark mode
-- Admin Login vs User Login
+- Admin Login vs User
+- 
 
   o TO MAKE AN ACCOUNT ADMIN USE THE FOLLOWING SQL AND REPLACE THE USERNAME WITH YOUR OWN
 
