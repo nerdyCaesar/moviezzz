@@ -137,5 +137,5 @@ function page_start(string $title): void {
         <h1>' . e($title) . '</h1>';
 }
 function page_end(): void {
-    echo '</main><footer>Team N · Database starter · Sample catalog is fictional</footer></body></html>';
+    echo '</main><footer>Team 4 · MOVIEZZZ · @2026</footer></body></html>';
 }
