@@ -28,9 +28,11 @@ Searchbar with title, genre, duration and rating filters
 - CSS for the website
 - set up the database
 
-## Next on the list
-- Loading Screen
+## My features - Nich
+- Light/Dark mode
 - Admin Login vs User Login
+
+## Next on the list
 - Loading Screen
 - Forgot Password (optional)
 
