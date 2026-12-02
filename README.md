@@ -32,6 +32,7 @@ Searchbar with title, genre, duration and rating filters
 - Light/Dark mode
 - Admin Login vs User Login
   o TO MAKE AN ACCOUNT ADMIN USE THE FOLLOWING SQL AND REPLACE THE USERNAME WITH YOUR OWN
+
     UPDATE users u
     JOIN credentials c ON c.user_id = u.user_id
     SET u.role_id = 2
