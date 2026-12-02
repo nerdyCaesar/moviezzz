@@ -69,11 +69,57 @@ function input(array $source, string $key): string {
 }
 function page_start(string $title): void {
     $user = current_user();
-    echo '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'.e($title).' · Moviezzz</title><link rel="stylesheet" href="assets/styles.css"><script src = "assets/ui.js" defer></script><body><header><a class="brand" href="index.php">MOVIEZZZ</a><nav><a href="index.php">Movies</a> ';
+
+    echo '<!doctype html>
+    <html lang="en">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>' . e($title) . ' · Moviezzz</title>
+
+    <script>
+        // Apply the saved theme before the page displays.
+        (function () {
+            try {
+                const savedTheme = localStorage.getItem("moviezzz-theme");
+                const theme = savedTheme ||
+                    (window.matchMedia("(prefers-color-scheme: dark)").matches
+                        ? "dark" : "light");
+
+                document.documentElement.setAttribute("data-theme", theme);
+            } catch (error) {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        })();
+    </script>
+
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/ui.js" defer></script>
+
+    <body>
+    <header>
+        <a class="brand" href="index.php">MOVIEZZZ</a>
+        <nav>
+            <a href="index.php">Movies</a>
+            <button type="button" id="theme-toggle" aria-pressed="false">
+                Dark mode
+            </button>';
+
     if ($user) {
-        echo '<a href="index.php?favorites=1">Favorites</a> <span>'.e($user['username']).'</span> <form class="inline" method="post" action="logout.php"><input type="hidden" name="csrf" value="'.e(csrf()).'"><button>Log out</button></form>';
-    } else echo '<a href="login.php">Log in</a> <a href="register.php">Register</a>';
-    echo '</nav></header><main><h1>'.e($title).'</h1>';
+        echo '<a href="index.php?favorites=1">Favorites</a>
+            <span>' . e($user['username']) . '</span>
+            <form class="inline" method="post" action="logout.php">
+                <input type="hidden" name="csrf" value="' . e(csrf()) . '">
+                <button>Log out</button>
+            </form>';
+    } else {
+        echo '<a href="login.php">Log in</a>
+            <a href="register.php">Register</a>';
+    }
+
+    echo '</nav>
+    </header>
+    <main>
+        <h1>' . e($title) . '</h1>';
 }
 function page_end(): void {
     echo '</main><footer>Team N · Database starter · Sample catalog is fictional</footer></body></html>';
