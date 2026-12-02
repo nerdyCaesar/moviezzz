@@ -15,7 +15,24 @@ This is the project for CS 235- Web and Database Development
 ## Current milestone
 
 Database connection and professor's Part 1 authentication schema.
-Registration and login alonside other features are still pending.
+Login system works as well as logout system. 
+Reviews can be added, edited and deleted.
+Favorites can be added and removed.
+Registration requires all fields to be filled.
+Rating can be given to the movie
+Searchbar with title, genre, duration and rating filters
+
+## My features - Piyush
+- bootstrap and the default database settings plus connection   for the base version
+- index, movie and registration features
+- CSS for the website
+- set up the database
+
+## Next on the list
+- Loading Screen
+- Admin Login vs User Login
+- Loading Screen
+- Forgot Password (optional)
 
 ## Collaboration
 
