@@ -217,3 +217,109 @@ main {
         transform: none;
     }
 }
+/* =================================
+   DARK MODE
+================================= */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    color: #e6edf3;
+    background: #121b24;
+}
+
+html[data-theme="dark"] body {
+    background: #121b24;
+    color: #e6edf3;
+}
+
+/* Header */
+html[data-theme="dark"] header {
+    background: #09141e;
+    color: #ffffff;
+}
+
+/* Main content */
+html[data-theme="dark"] main {
+    color: #e6edf3;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3 {
+    color: #f1f5f9;
+}
+
+/* Movie cards and filter section */
+html[data-theme="dark"] article,
+html[data-theme="dark"] .filters {
+    background: #1d2b38;
+    border-color: #344656;
+    color: #e6edf3;
+}
+
+/* Links */
+html[data-theme="dark"] a {
+    color: #65c6d2;
+}
+
+html[data-theme="dark"] header a {
+    color: #ffffff;
+}
+
+/* Form fields */
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+    background: #263746;
+    color: #ffffff;
+    border-color: #506577;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+    color: #a9b8c5;
+}
+
+/* Buttons */
+html[data-theme="dark"] button {
+    background: #167d8c;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] button:hover {
+    background: #2095a5;
+}
+
+/* Smaller text and labels */
+html[data-theme="dark"] .muted,
+html[data-theme="dark"] footer {
+    color: #a9b8c5;
+}
+
+html[data-theme="dark"] .tag {
+    color: #65c6d2;
+}
+
+/* Notices and errors */
+html[data-theme="dark"] .notice {
+    background: #183b3b;
+    color: #d9f5ef;
+}
+
+html[data-theme="dark"] .error {
+    background: #482626;
+    color: #ffe1e1;
+}
+
+/* Separators */
+html[data-theme="dark"] hr {
+    border-top-color: #344656;
+}
+
+/* Keyboard focus */
+html[data-theme="dark"] input:focus,
+html[data-theme="dark"] select:focus,
+html[data-theme="dark"] textarea:focus {
+    border-color: #65c6d2;
+    box-shadow: 0 0 0 3px rgba(101, 198, 210, 0.2);
+}
